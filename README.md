@@ -57,6 +57,15 @@ I build machine learning systems for scientific data and real-world products: da
 
 ---
 
+### 🪟 Single-Image Reflection Removal
+*A U-Net with a pretrained ResNet-34 encoder that removes window reflections from a single photo (PyTorch)*
+- Improved PSNR from **29.06 dB** (unprocessed input) to **32.87 dB** on the 300 OpenRR-5k validation images
+- Compared 7 models step by step: residual learning, pretrained encoder, perceptual loss, larger crops, and clean pairs
+
+🔗 Repo: [single-image-reflection-removal](https://github.com/joysaha02/single-image-reflection-removal)
+
+---
+
 ### 🛍️ Shoppers.AI
 *An AI personal shopping agent used by about 15,000 people*
 - Available as a Chrome extension, WhatsApp bot, and Telegram bot
