@@ -18,6 +18,17 @@ I build machine learning systems for scientific data and real-world products: da
 
 ---
 
+## 🏆 ML Competition Results
+
+*CS 5361/6361 Machine Learning challenges on CodaBench, The University of Texas at El Paso, Fall 2026*
+
+| Challenge | Result | Approach | Repo |
+|---|---|---|---|
+| **Unsupervised:** cluster two anonymized datasets | 🥈 **2nd of 49** (mean ARI 0.851) | Noise-feature removal, then consensus clustering over hundreds of spectral, Ward, UMAP, and GMM runs | [ML_Unsupervised_Learning_Competition](https://github.com/joysaha02/ML_Unsupervised_Learning_Competition) |
+| **Supervised:** three anonymized tabular tasks | 🥉 **3rd place** (score 0.9453) | Data understanding first, cross-validation for every decision; CatBoost, gradient boosting, and SVMs | [ML_Supervised_Learning_Competition](https://github.com/joysaha02/ML_Supervised_Learning_Competition) |
+
+---
+
 ## 🔬 Featured Projects
 
 ### ⚛️ Accelerating GW Calculations with ML
